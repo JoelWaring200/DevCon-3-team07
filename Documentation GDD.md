@@ -106,10 +106,10 @@ Size
 - 78ft 23.79 meter wingspan    
 
 Weight
- - 110,000 kg   
+- 110,000 kg   
 
 Speed
- - 17,321 mph velocity   
+- 17,321 mph velocity   
 
 Engines/ Thrusters (Thrusters and spinning wheels | how things fly) 
 - Has 3 main engines  
