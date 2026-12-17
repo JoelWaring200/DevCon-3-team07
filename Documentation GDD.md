@@ -134,7 +134,7 @@ Size
 - 73 meters wide
 
 Weight
- -  419,725 kg 
+- 419,725 kg 
 
 #### China’s Tiangong SS (Jones & Dobrijevic, 2023) 
 
