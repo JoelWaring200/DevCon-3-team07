@@ -101,9 +101,9 @@ This level will follow a similar structure to the first for passing through ring
 #### Space shuttle Orbiter (International Space Station Facts and figures, 2024)  
 
 Size
-- 122ft 37.24 meters long
-- 57ft 17.86 meters height
-- 78ft 23.79 meter wingspan    
+- 37.24 meters long (122ft)
+- 17.86 meters height (57ft)
+- 23.79 meters wingspan (78ft)
 
 Weight
 - 110,000 kg   
@@ -114,24 +114,24 @@ Speed
 Engines/ Thrusters (Thrusters and spinning wheels | how things fly) 
 - Has 3 main engines  
 - thrust of 1.2 million lb (544,310kg) that can be varied over a range of 65-109% their rated power level  
-- 38 main thrusters providing 3870 newtons (394.6kg)Of thrust with a specific impulse of 289s )
+- 38 main thrusters providing 3870 newtons (394.6kg) of thrust with a specific impulse of 289s)
 - 6 smaller vernier thrusters as 111newtons (11.31kg)
 ### 5.2 ASTEROIDS
 
-#### Approx Small Asteroid (Kennewell, Space Weather Services website)  
-- 33ft diameter
+#### Approx. Small Asteroid (Kennewell, Space Weather Services website)  
+- 10.05 meters diameter (33ft)
 -  650,000 kg  
   
 #### Hygiea (Miller, 2024)  
 - 8.7 x 1019  kg (87 x 1018 kg) {87 quintillion kg}
-- 433km diameter
+- 433km diameter (433000 meters, 1420603 ft)
 ### 5.3 SPACE STATIONS
 
 #### International Space Station (International Space Station Facts and figures 2024) 
 
 Size
-- 109 meters long
-- 73 meters wide
+- 109 meters long (357ft)
+- 73 meters wide (239ft)
 
 Weight
 - 419,725 kg 
@@ -139,8 +139,8 @@ Weight
 #### China’s Tiangong SS (Jones & Dobrijevic, 2023) 
 
 Size
-- 55.6 metres long
- - 39 meters wide 
+- 55.6 metres long (182ft)
+ - 39 meters wide (127ft)
 
 Weight
 - 70,000 kg
