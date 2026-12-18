@@ -134,27 +134,13 @@ GameObject:
   - component: {fileID: 42342964}
   - component: {fileID: 42342963}
   - component: {fileID: 42342962}
-  - component: {fileID: 42342961}
   m_Layer: 0
   m_Name: ring
-  m_TagString: Untagged
+  m_TagString: Ring
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!114 &42342961
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 42342960}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 46e3a377cfb6e1c46be70edc3bd5d004, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  ringsCollected: 0
 --- !u!136 &42342962
 CapsuleCollider:
   m_ObjectHideFlags: 0
@@ -485,30 +471,13 @@ GameObject:
   - component: {fileID: 725577273}
   - component: {fileID: 725577272}
   - component: {fileID: 725577271}
-  - component: {fileID: 725577270}
   m_Layer: 0
   m_Name: goal
-  m_TagString: Untagged
+  m_TagString: Goal
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!114 &725577270
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 725577269}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 275d3f483f8f87a4f97810e5532d6f71, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  pointsPerRing: 100
-  secondPenalty: 1
-  scoreText: {fileID: 108395683}
-  wordText: {fileID: 833137350}
 --- !u!135 &725577271
 SphereCollider:
   m_ObjectHideFlags: 0
@@ -903,6 +872,7 @@ GameObject:
   - component: {fileID: 1330276987}
   - component: {fileID: 1330276992}
   - component: {fileID: 1330276991}
+  - component: {fileID: 1330276993}
   m_Layer: 0
   m_Name: player
   m_TagString: Player
@@ -1039,6 +1009,23 @@ CharacterController:
   m_SkinWidth: 0.08
   m_MinMoveDistance: 0.001
   m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &1330276993
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1330276984}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7e8ee2fa66fad20418e0785a3c030029, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  ringsCollected: 0
+  pointsPerRing: 100
+  secondPenalty: 1
+  scoreText: {fileID: 108395683}
+  wordText: {fileID: 833137350}
 --- !u!1 &1350803529
 GameObject:
   m_ObjectHideFlags: 0
