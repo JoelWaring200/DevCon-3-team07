@@ -941,7 +941,7 @@ MonoBehaviour:
   pointsPerRing: 100
   secondPenalty: 1
   scoreText: {fileID: 773244465}
-  wordText: {fileID: 0}
+  wordText: {fileID: 191992366}
 --- !u!1 &1957942534
 GameObject:
   m_ObjectHideFlags: 0
