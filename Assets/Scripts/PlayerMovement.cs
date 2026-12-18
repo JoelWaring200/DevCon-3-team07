@@ -16,9 +16,9 @@ public class PlayerMovement : MonoBehaviour
     private float yawInput;
 
     //Speed
-    [SerializeField] private float speedMult = 10f;
-    [SerializeField] private float speedMultAngle = 2f;
-    [SerializeField] private float speedRollMult = 2f;
+    [SerializeField] private float speedMult = 1f;
+    [SerializeField] private float speedMultAngle = 0.5f;
+    [SerializeField] private float speedRollMult = 0.05f;
 
     void Start()
     {
