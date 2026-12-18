@@ -25,41 +25,38 @@ public class AsteroidSpawner : MonoBehaviour
 
     public void SpawnAsteroids()
     {
-        // Get spawn area boundaries
+        //spawn bounds
         Bounds bounds = spawnArea.bounds;
 
-        // Calculate total 3D volume
+        //volume
         float totalArea = bounds.size.x * bounds.size.y * bounds.size.z;
 
-        // Calculate how many asteroids should spawn
+        //number of asteroids
         int asteroidCount = Mathf.RoundToInt((totalArea / areaSize) * density);
         int spawned = 0;
         int attempts = 0;
 
-        // Randomly spawn asteroids until the target is reached
+        //spawn
         while (spawned < asteroidCount && attempts < asteroidCount)
         {
             attempts++;
 
-            // Random position inside spawn area
+            //pos
             Vector3 position = new Vector3(Random.Range(bounds.min.x, bounds.max.x), Random.Range(bounds.min.y, bounds.max.y), Random.Range(bounds.min.z, bounds.max.z));
 
-            // Random asteroid prefab
+            //prefab
             GameObject prefab = asteroidPrefabs[Random.Range(0, asteroidPrefabs.Length)];
 
             if (prefab == null) continue;
 
-            // Spawn asteroid with random rotation
+            //rotation
             GameObject asteroid = Instantiate(prefab, position, Random.rotation);
 
-            // Randomize size
+            //size
             float scale = Random.Range(minScale, maxScale);
             asteroid.transform.localScale *= scale;
 
             spawned++;
         }
-
-        // Display number of spawned asteroids
-        Debug.Log("Spawned " + spawned + " asteroids.");
     }
 }
