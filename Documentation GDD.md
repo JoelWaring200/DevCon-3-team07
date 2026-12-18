@@ -1,4 +1,4 @@
-# "Game Name" GDD
+# Space Traveler "DevCon#3" GDD
 ## TABLE OF CONTENTS
 
 1. GAMEPLAY
@@ -57,7 +57,9 @@ Hazard Objects:
 - Asteroids
 ### 1.5 CONTROLS
 
-??
+WASD to move your player forward, backward, and strafe left and right 
+Q and E to rotate your ship on the x axis
+Arrow keys to rotate on the y and z axis
 ### 1.6 GAMEPLAY LOOP
 
 The player will start the level navigating towards their first ring. After this asteroids will start to spawn creating a greater level of challenge whilst the player navigates rings. Overall the player will move in the direction of a Space Station goal point while trying to go through as many rings as possible, as quick as possible.
@@ -81,7 +83,7 @@ The player should feel enticed to repeat levels in order to refine their mechani
 ## 3. DESIGN RATIONAL
 ### 3.1 DESIGN STRUCTURE
 
-???
+The player is meant to follow a straight forward path through rings they can see, towards a space station as their goal. The design is meant to be straight forward without any hidden elements or rings since the players main goal is to master movement through rings and avoid asteroids.
 ### 3.2 PROTOTYPING GOALS
 
 The goal of this prototype is to introduce the mechanics of asteroids. We want to gauge if the player is able to quickly and effectively avoid asteroids while also meeting their goalpoint of hitting as many rings as possible. While the asteroids should add an additional layer of challenge, they should not make the player unable to meet the initial game goal of navigating rings under physics. This prototype should both help us measure the gamification of the asteroids against physics and balance the spawn/speed of its challenge.
@@ -94,7 +96,7 @@ The Target audience for this game is Anyone, as its mechanics follow mainly arou
 This level will follow a similar structure to the first for passing through rings. Where this level will however differ is the added goalpost of the Space Station that the player is heading towards for safety. The second difference is the addition of asteroids to add an extra level of difficulty for the player in this level. The rings will maintain a similar format to give the player a sense of familiarity with the mechanics they just learned. Since the asteroids are changing up how the player will experience the game, this level will not vary the formation of the rings. Since this will be the second level this should provide the player the ability to further tighten their base mechanics without adding any new movement variants; ex. Speed boosts.
 ### 4.2 UI INTERFACE
 
-??
+The level will not contain UI until the player finishes the level, at which point a final score UI will pop up center screen for the player.
 ## 5. METRIC RESEARCH AND REFERENCES
 ### 5.1 SHIPS
 
@@ -185,7 +187,7 @@ Since everything is falling at the same rate, the use of thrusters and torque is
 
 ## 6. PLAYTEST NOTES AND ITTERATION
 
-??
+No playtest to record at the current date.
 ## 7. STORY
 
 You are Nicola Scepterfield, head of a team of astronauts tasked with testing out the newest space craft “The Asfalís”. You start off your adventure running routine drills testing the ships functionality and looking for any maintenance errors. While your initial journey starts off as expected you soon find yourself flung into unexpected fields of asteroids, odd cargo jobs and a mysterious cultural exchange that has Nicola questioning her company's true intentions. Is this really just any other set of orders, or has Nicola and her team fallen into some deeper secret?
