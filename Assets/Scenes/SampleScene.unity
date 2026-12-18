@@ -835,7 +835,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5679976241256496013, guid: feeafe5a134b0414eb6dead07f181174, type: 3}
       propertyPath: maxScale
-      value: 5
+      value: 7
+      objectReference: {fileID: 0}
+    - target: {fileID: 5679976241256496013, guid: feeafe5a134b0414eb6dead07f181174, type: 3}
+      propertyPath: minScale
+      value: 4
       objectReference: {fileID: 0}
     - target: {fileID: 7894591525969189824, guid: feeafe5a134b0414eb6dead07f181174, type: 3}
       propertyPath: m_Name

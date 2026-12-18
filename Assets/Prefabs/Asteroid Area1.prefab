@@ -57,8 +57,8 @@ MonoBehaviour:
   - {fileID: 3130897492585189714, guid: 62bb66fca67e505428b19e70eb25a589, type: 3}
   density: 5
   areaSize: 10000
-  minScale: 2
-  maxScale: 5
+  minScale: 4
+  maxScale: 7
   spawnArea: {fileID: 7469423285184905045}
 --- !u!65 &7469423285184905045
 BoxCollider:
